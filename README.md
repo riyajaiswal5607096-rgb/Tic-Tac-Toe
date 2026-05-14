@@ -20,6 +20,8 @@ An interactive Tic Tac Toe game built using HTML, CSS, and JavaScript.
 3. First player to get 3 in a row wins
 4. If all cells are filled, the game is a draw
 
+live-link:gamely84f8be.netlify.app
+
 ## Project Structure
 - index.html → structure
 - style.css → styling
